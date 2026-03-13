@@ -1,0 +1,29 @@
+model_provider = "codex"
+model = "gpt-5.4"
+model_reasoning_effort = "xhigh"
+disable_response_storage = true
+
+[model_providers.codex]
+name = "codex"
+base_url = "https://new.xychatai.com/codex"
+wire_api = "responses"
+env_key = "CODEX_API_KEY"
+[features]
+rmcp_client = true
+streamable_shell = false
+unified_exec = false
+view_image_tool = true
+
+[projects.'\\?\C:\Users\HP\Desktop\FastApi_order']
+trust_level = "trusted"
+
+[notice.model_migrations]
+"gpt-5.3-codex" = "gpt-5.4"
+
+[windows]
+sandbox = "unelevated"
+
+[mcp_servers.playwright]
+type = "stdio"
+command = "npx"
+args = ["@playwright/mcp@latest"]
